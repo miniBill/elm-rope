@@ -156,8 +156,7 @@ Complexity: O(n)
 map : (a -> b) -> Rope a -> Rope b
 map f rope =
     rope
-        |> foldl (\e acc -> f e :: acc) []
-        |> List.reverse
+        |> foldr (\e acc -> f e :: acc) []
         |> Leaf
 
 
